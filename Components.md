@@ -25,16 +25,16 @@ __Note:__ All ccsh packages should include a `.pc` file for pkg-config support.
 `sample.cpp`:
 
 ```C++
-    #include <ccsh/ccsh.hpp>
-    int main()
-    {
-        ccsh::shell("ls");
-    }
+#include <ccsh/ccsh.hpp>
+int main()
+{
+    ccsh::shell("ls");
+}
 ```
 
 ```sh
-    $ g++ `pkg-config --cflags --libs` sample.cpp -o sample
-    $ ./sample
+$ g++ `pkg-config --cflags --libs` sample.cpp -o sample
+$ ./sample
 ```
 
 GCC 4.8+ and Clang 3.5+ are supported.
@@ -48,19 +48,19 @@ If you want to use ccsh as a small, standalone script instead of a shell / pytho
 `sample.cpp`:
 
 ```C++
-    #!/usr/bin/ccshc -pedantic
+#!/usr/bin/ccshc -pedantic
 
-    #include <iostream>
+#include <iostream>
 
-    int main(int argc, const char* const* argv)
-    {
-        std::cout << "Got " << argc-1 << " arguments." << std::endl;
-    }
+int main(int argc, const char* const* argv)
+{
+    std::cout << "Got " << argc-1 << " arguments." << std::endl;
+}
 ```
 
 ```sh
-    $ ./sample.cpp example-arg1 example-arg2
-    Got 2 arguments.
+$ ./sample.cpp example-arg1 example-arg2
+Got 2 arguments.
 ```
 
 Shebang specifies the `ccshc` executable, that compiles and runs your program. 
