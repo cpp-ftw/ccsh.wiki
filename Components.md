@@ -12,7 +12,7 @@ ccsh is not a simple executable like bash. It consists of four main front-ends, 
 * Tests (`test` folder)
 * Samples (`sample` folder)
 
-Tests are standard GoogleTest suites of the scripting library. Samples are currently useless for users.
+Tests are standard GoogleTest suites of the scripting library. See [Examples](Examples) page for samples.
 
 ***
 
