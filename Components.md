@@ -3,10 +3,10 @@
 ccsh is not a simple executable like bash. It consists of four main front-ends, and two other components for developers, which are described in this page.
 
 #### Front-ends are:
-* Scripting library (`include` and `lib` folders)
-* Compiler helper (`cc` folder)
-* Interactive shell (`ui` folder)
-* Wrappers for native binaries (`wrappers` folder)
+* [Scripting library](#scripting-library) (`include` and `lib` folders)
+* [Compiler helper](#compiler-helper) (`cc` folder)
+* [Interactive shell](#interactive-shell) (`ui` folder)
+* [Wrappers for native binaries](#wrappers-for-native-binaries) (`wrappers` folder)
 
 #### Other components
 * Tests (`test` folder)
@@ -76,9 +76,9 @@ __Note:__ All ccsh packages should place the most recent version of `ccshc` to `
 
 This is a bash-like interactive C++ "interpreter", namely `ccsh` executable. It might come useful if you want to play around ccsh, but not intended for scripting or everyday use. It uses cling as a backend, which is a C++ Just-In-Time compiler, it gives you a prompt and compiles your code line-by-line. 
 
-`ccsh` does nothing more than loading the scripting library into ccsh, and loading your `ccshrc.hpp`. That is either `/etc/ccsh/ccshrc.hpp` or `~/.ccshrc.hpp`. In addition to standard ccsh features, you can customize ccsh prompt as shown in the default `ccshrc.hpp`.
+`ccsh` does nothing more than loading the scripting library into cling, and loading your `ccshrc.hpp`. That is either `/etc/ccsh/ccshrc.hpp` or `~/.ccshrc.hpp`. In addition to standard ccsh features, you can customize ccsh prompt as shown in the default `ccshrc.hpp`.
 
-See cling for more documentation.
+See [cling](https://root.cern.ch/cling) for more documentation.
 
 ## Wrappers for native binaries
 
@@ -113,7 +113,7 @@ Arguments with closed-set values are translated to __nested__ enums, and functio
 
 These functions may throw exceptions if the format is non-conforming to the target command.
 
-Bad thing is, I haven't found a stable way to parse all documentations of all commands and generating functions, so these have to be translated manually. Thus these are still under construction. 
+Bad thing is, we haven't found a stable way to parse all documentations of all commands and generating functions, so these have to be translated manually. Thus these are still under construction. 
 
 These wrappers are organized into folders within `ccsh` root include folder with the following conventions:
 
@@ -123,4 +123,4 @@ These wrappers are organized into folders within `ccsh` root include folder with
 
 Currently `core` is the only reserved folder.
 
-See Contributing page for more information. 
+See [Contributing](Contributing) page for more information. 
