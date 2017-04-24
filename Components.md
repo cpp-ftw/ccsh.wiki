@@ -39,7 +39,7 @@ $ ./sample
 
 GCC 4.8+ and Clang 3.5+ are supported.
 
-See Running commands for scripting documentation.
+See [Running commands](Using-ccsh) for scripting documentation.
 
 ## Compiler helper
 
