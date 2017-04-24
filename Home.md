@@ -8,9 +8,9 @@ Currently all bash features are believed to be implemented in ccsh, except job c
 
 ## Table of Contents
 
-* Components
+* [Components](Components)
 * Using ccsh
-* Compiling ccsh
-* Getting ccsh
-* Examples
-* Contributing
+* [Compiling ccsh](Compiling)
+* [Getting ccsh](Getting-ccsh)
+* [Examples](Examples)
+* [Contributing](Contributing)
