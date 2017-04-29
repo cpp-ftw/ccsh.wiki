@@ -33,7 +33,7 @@ int main()
 ```
 
 ```sh
-$ g++ `pkg-config --cflags --libs` sample.cpp -o sample
+$ g++ `pkg-config --cflags --libs ccsh` sample.cpp -o sample
 $ ./sample
 ```
 
