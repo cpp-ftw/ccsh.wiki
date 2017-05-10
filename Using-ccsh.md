@@ -108,7 +108,7 @@ auto f = [&](int, int out, int)
 f | shell("cowsay");
 ```
 
-These functors are designed for pipes, but you can make a standalone command from 
+These functors are designed for pipes, but you can make a standalone `command` from a `command_functor` using `command_make` function, the return value is usable anywhere just like any command.
 
 ### Logical chaining
 
